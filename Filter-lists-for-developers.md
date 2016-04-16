@@ -25,7 +25,6 @@ place! Here's an example filter list:
 
 # Allow messages from senders beginning with "+123" and body containing "blah"
 ~^\+123:blah
-
 ```
 
 ## How to write filter lists
