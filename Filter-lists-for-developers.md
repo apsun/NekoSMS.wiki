@@ -1,5 +1,3 @@
-# Filter lists for developers
-
 So you want to write a filter list for NekoSMS? You've come to the right
 place! Here's an example filter list:
 
