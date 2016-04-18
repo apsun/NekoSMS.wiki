@@ -34,8 +34,8 @@ place! Here's an example filter list:
 Comments are denoted by lines starting with `#`. Inline comments are not
 supported.
 
-On all lines, trailing (but not leading) whitespace is ignored. If you
-want to match trailing whitespace, use `\s` instead.
+On all lines, leading and trailing whitespace is ignored. If you
+want to match boundary whitespace, use `\s` instead.
 
 ### File header
 
@@ -43,7 +43,7 @@ The file must start with **exactly** the following line (8 x `#` x 2):
 
 `######## NekoSMS filter list v1 ########`
 
-You must then include some minimal metadata about your file:
+You *must* then include some minimal metadata about your file:
 
 - `id`: A globally unique ID for your filter list. Used to perform list updates.
 - `name`: A user-friendly name to display within the app.
