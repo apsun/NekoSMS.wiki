@@ -3,7 +3,7 @@ place! Here's an example filter list:
 
 ```text
 ######## NekoSMS filter list v1 ########
-# @id         com.crossbowffs.myfilterlist
+# @namespace  com.crossbowffs.myfilterlist
 # @name       My Filter List
 # @version    14
 # @author     Andrew Sun
@@ -45,7 +45,7 @@ The file must start with **exactly** the following line (8 x `#` x 2):
 
 You *must* then include some minimal metadata about your file:
 
-- `id`: A globally unique ID for your filter list. Used to perform list updates.
+- `namespace`: A globally unique ID for your filter list. Used to perform list updates.
 - `name`: A user-friendly name to display within the app.
 - `version`: An integer representing the current filter list version.
 
