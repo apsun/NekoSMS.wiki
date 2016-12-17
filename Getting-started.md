@@ -2,15 +2,15 @@ First, make sure you are on the `Blacklist rules` page:
 
 ![](http://i.imgur.com/MyAzi9o.png)
 
-You will see something like this. Let's create a new filter rule! Click the pink create button at the bottom-right.
+Let's create a new filter rule! Click the pink create button at the bottom-right:
 
 ![](http://i.imgur.com/AHHAGbP.png)
 
-This screen should pop up.
+This opens the filter rule editor:
 
 ![](http://i.imgur.com/qa7nTDu.png)
 
-See the two tabs at the top, `Sender` and `Body`? Select the `Body` tab. This means that our filter rule will match against the message text, not the phone number of the sender.
+First, select the `Body` tab at the top. This means that our filter rule will match against the message text, not the phone number of the sender.
 
 Next, enter the keyword(s) that you want to block in the `Pattern` textbox. Here, I have entered `cat facts`, but you can type whatever you want, of course.
 
@@ -20,7 +20,7 @@ Your screen should now look like this:
 
 ![](http://i.imgur.com/WdoSnVb.png)
 
-Now save your filter rule by pressing the checkmark at the top-left. You should return to this page:
+Now save your filter rule by pressing the checkmark at the top-left. You should return to the filter list page:
 
 ![](http://i.imgur.com/7CDYnIO.png)
 
