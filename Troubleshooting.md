@@ -2,7 +2,7 @@
 
 Have you tried turning it off and on again?
 
-# Xposed Framework
+# Xposed framework
 
 This should be obvious, but NekoSMS requires the Xposed framework to function correctly. If you don't have Xposed installed, there is absolutely zero chance that this app will work. Also, make sure you've enabled the module in the Xposed Installer and rebooted your phone.
 
