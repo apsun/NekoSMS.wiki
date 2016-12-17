@@ -1,0 +1,19 @@
+## It doesn't work!
+
+Have you tried turning it off and on again?
+
+## Xposed
+
+This should be obvious, but NekoSMS requires the Xposed framework to function correctly. If you don't have Xposed installed, there is absolutely zero chance that this app will work. Also, make sure you've enabled the module in the Xposed Installer and rebooted your phone.
+
+## Task killers
+
+If you are using an app killer/freezer app (Greenify, ForceStopGB, etc), you must whitelist NekoSMS. This is because the Xposed module needs to load the filter rules from the app's database. Don't worry, this app won't kill your battery life. Really.
+
+## Unsupported OS
+
+Since Google is frequently changing the SMS handling code, the module might break on a new version of Android. Also, there is the possibility that your ROM has modified the SMS code as well.
+
+## Buggy code
+
+I am human too. Please [submit a bug report](https://github.com/apsun/NekoSMS/issues) if none of the other problems apply to you. Remember to include your phone info, your Android version, and your Xposed logs.
