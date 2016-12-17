@@ -37,7 +37,7 @@ Currently, NekoSMS supports these matching modes:
 
 Regular expressions are matched in *find* mode - that is, they will match any substring in the text. For example, a pattern of `ABCD` will match `ABCD`, `ABCDEFG`, and `12ABCD34`. If you only want to match `ABCD`, surround your pattern with `^` and `$`. See [this link](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html) for more information.
 
-When using Unicode escape sequences, make sure to match against the NFC-normalized form. For example, if you want to match the text `はづき`, your pattern must either be `はづき` or `\u306F\u3065\u304D`, **NOT** `\u306F\u3064\u3099\u304D`. If you are not using Unicode escape sequences in your regex patterns, you can ignore this.
+When using Unicode escape sequences, make sure to match against the NFC-normalized form. For example, if you want to match the text `はづき`, your pattern must either be `はづき` or `\u306F\u3065\u304D` (`は+づ+き`), **NOT** `\u306F\u3064\u3099\u304D` (`は+つ+◌゙ +き`). If you are not using Unicode escape sequences in your regex patterns, you can safely ignore this.
 
 ## Wildcard mode
 
