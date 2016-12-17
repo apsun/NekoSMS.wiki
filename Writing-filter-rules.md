@@ -14,7 +14,7 @@ There are no exceptions. You cannot give a blacklist rule a higher priority than
 
 Rules can match against the message sender, body, or both. If you enter a pattern in both the sender and body tabs, the message will only be matched if **both** patterns match the corresponding field.
 
-Note that the sender field can be a bit weird. In your SMS app, it probably displays as `(123) 456-7890` or some other format. However, NekoSMS only sees the **unformatted** sender number. For most senders, it either looks like `+11234567890` or `10086`. Many SMS apps display this in a "message details" page, which you can find by long-pressing on the message in your inbox.
+Note that the sender field can be a bit weird. In your SMS app, it probably displays as `(123)-456-7890` or some other format. However, NekoSMS only sees the **unformatted** sender number. For most senders, it either looks like `+11234567890` or `10086`. Many SMS apps display this in a "message details" page, which you can find by long-pressing on the message in your inbox.
 
 Examples:
 
