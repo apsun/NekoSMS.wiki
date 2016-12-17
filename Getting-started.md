@@ -2,11 +2,11 @@ First, make sure you are on the `Blacklist rules` page:
 
 ![](http://i.imgur.com/MyAzi9o.png)
 
-Let's create a new filter rule! Click the pink create button at the bottom-right:
+This is where all your blacklist filter rules are located (after you create them, of course).
 
 ![](http://i.imgur.com/AHHAGbP.png)
 
-This opens the filter rule editor:
+Let's create a new filter rule! Click the pink create button at the bottom-right, which opens the filter rule editor:
 
 ![](http://i.imgur.com/qa7nTDu.png)
 
