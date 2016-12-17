@@ -1,0 +1,33 @@
+First, make sure you are on the `Blacklist rules` page:
+
+![](http://i.imgur.com/MyAzi9o.png)
+
+You will see something like this. Let's create a new filter rule! Click the pink create button at the bottom-right.
+
+![](http://i.imgur.com/AHHAGbP.png)
+
+This screen should pop up.
+
+![](http://i.imgur.com/qa7nTDu.png)
+
+See the two tabs at the top, `Sender` and `Body`? Select the `Body` tab. This means that our filter rule will match against the message text, not the phone number of the sender.
+
+Next, enter the keyword(s) that you want to block in the `Pattern` textbox. Here, I have entered `cat facts`, but you can type whatever you want, of course.
+
+For now, you can leave the `Mode` and `Case` options unchanged. These control how the text is matched against your pattern. `Contains` means that we are checking if the text *contains* your keyword(s), and `Insensitive` means that we are ignoring the case of the text (e.g. `Cat facts`, `CaT fAcTs`, and `CAT FACTS` will all match this rule).
+
+Your screen should now look like this:
+
+![](http://i.imgur.com/WdoSnVb.png)
+
+Now save your filter rule by pressing the checkmark at the top-left. You should return to this page:
+
+![](http://i.imgur.com/7CDYnIO.png)
+
+Congratulations! You've just written your first filter rule! Now try sending yourself a message containing the keywords you typed earlier.
+
+You can see all your blocked messages by going to the `Blocked messages` page:
+
+![](http://i.imgur.com/vnOUW9K.png)
+
+For a more detailed explanation on all the available options, [see here](https://github.com/apsun/NekoSMS/wiki/Filter-rules).
