@@ -4,10 +4,7 @@ Backup files are written to the `NekoSMS` directory on your external storage (a.
 
 # Backup file format
 
-NekoSMS backup files are really just `.json` files. This means that you can open your exported `.nsbak` files with your favorite text editor, change some stuff, and import it back into NekoSMS, no problem! Here's some pitfalls that you should keep in mind:
-
-- The file must be saved as `UTF-8`.
-- JSON syntax is very finicky. If you don't know what you're doing, you might corrupt your backup file.
+NekoSMS backup files are really just `.json` files. This means that you can open your exported `.nsbak` files with your favorite text editor, change some stuff, and import it back into NekoSMS, no problem! **Make sure to save your file with the `UTF-8` encoding.**
 
 Here's an example backup file:
 
@@ -39,8 +36,6 @@ Here's an example backup file:
     ]
 }
 ```
-
-The format should be pretty self-explanatory. Here's some specs:
 
 - `version` must be set to `3`. This is the backup file revision.
 - `action` must be either `block` or `allow`.
