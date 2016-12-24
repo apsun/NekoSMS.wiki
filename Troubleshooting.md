@@ -12,7 +12,7 @@ Try disabling all other Xposed modules and trying again. If the problem goes awa
 
 # Task killers
 
-If you are using an app killer/freezer app (Greenify, ForceStopGB, etc), you must whitelist NekoSMS. This is because the Xposed module needs to load the filter rules from the app's database. Don't worry, this app won't kill your battery life. I promise.
+If you are using an app killer/freezer app (Greenify, ForceStopGB a.k.a 阻止运行, etc), you must whitelist NekoSMS. This is because the Xposed module needs to load the filter rules from the app's database. Don't worry, this app won't kill your battery life. I promise.
 
 # Unsupported OS
 
