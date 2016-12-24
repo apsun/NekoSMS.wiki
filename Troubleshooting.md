@@ -1,6 +1,6 @@
 # It doesn't work!
 
-Have you tried turning it off and on again?
+Have you tried turning it off and on again? Before submitting a bug report, please make sure you've checked all of these things. Thanks :-)
 
 # Xposed framework
 
