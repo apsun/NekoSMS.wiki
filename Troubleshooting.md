@@ -20,4 +20,4 @@ Since Google is frequently changing the SMS handling code, the module might brea
 
 # Buggy code
 
-Nobody is perfect. Please [submit a bug report](https://github.com/apsun/NekoSMS/issues) if none of the other problems apply to you. Remember to include your device info, your Android version, and your Xposed logs.
+Nobody is perfect. Please [submit a bug report](https://github.com/apsun/NekoSMS/issues) if none of the other problems apply to you. Remember to include your device info, your Android version, and your Xposed logs (Xposed Installer -> Logs -> Menu -> Save to SD card).
