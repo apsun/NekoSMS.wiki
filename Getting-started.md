@@ -1,4 +1,4 @@
-First, make sure you are on the `Blacklist rules` page:
+Welcome to NekoSMS! This tutorial will teach you how to write some basic filter rules (for experienced users, you might want to read the [advanced guide](https://github.com/apsun/NekoSMS/wiki/Filter-rules) instead). To get started, first make sure you are on the `Blacklist rules` page:
 
 ![](http://i.imgur.com/MyAzi9o.png)
 
