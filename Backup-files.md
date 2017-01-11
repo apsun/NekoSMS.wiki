@@ -37,7 +37,7 @@ Here's an example backup file:
 }
 ```
 
-- `version` must be set to `3`. This is the backup file revision.
+- `version` must be set to `3`. This is the backup file format version.
 - `action` must be either `block` or `allow`.
 - `sender` and `body` objects must be omitted if they don't have any data.
 - `mode` must be one of `regex`, `wildcard`, `contains`, `prefix`, `suffix`, `equals`.
