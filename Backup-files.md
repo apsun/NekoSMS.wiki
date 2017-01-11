@@ -1,8 +1,8 @@
-# Using backup files
+### Using backup files
 
-Backup files are written to the `NekoSMS` directory on your external storage (a.k.a. `/sdcard`). To import a backup file, either open it directly from a file manager, or copy it to the `NekoSMS` directory and select it within the app.
+To import/export backup files, open the blacklist or whitelist rules section in the app and press the up/down icon at the top-right. Backup files are written to the `NekoSMS` directory on your external storage (i.e. `/sdcard/NekoSMS`). To import a backup file, either open it directly from a file manager, or copy it to the `NekoSMS` directory and select it within the app.
 
-# Backup file format
+### Backup file format
 
 NekoSMS backup files are really just `.json` files. This means that you can open your exported `.nsbak` files with your favorite text editor, change some stuff, and import it back into NekoSMS, no problem! **Make sure to save your file with the `UTF-8` encoding.**
 
