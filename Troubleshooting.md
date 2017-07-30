@@ -16,7 +16,7 @@ Try disabling all other Xposed modules and trying again. If the problem goes awa
 
 ### Unsupported ROM
 
-Since Google is frequently changing the SMS handling code, the module might break on a new version of Android. Also, there is the possibility that your ROM has modified the SMS code as well. Currently, NekoSMS officially supports Android versions 4.4 through 6.0. Android 7.0 compatibility is currently in testing. Android 4.3 and below is not supported.
+Since Google is frequently changing the SMS handling code, the module might break on a new version of Android. Also, there is the possibility that your ROM has modified the SMS code as well. Currently, NekoSMS officially supports Android versions 4.4 through 7.0. Android 8.0 is not officially supported yet, but it might work anyways. Android 4.3 and below is not supported.
 
 ### Buggy code
 
